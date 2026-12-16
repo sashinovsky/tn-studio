@@ -1,0 +1,22 @@
+{
+  "defaultPack": "tn2209",
+  "packs": [
+    {
+      "id": "tn2109",
+      "title": "TN2109",
+      "subtitle": "Оформление 2109",
+      "format": "tn2109",
+      "manifest": "packs/tn2109/scenes.json",
+      "project": "packs/tn2109/ir/project.json",
+      "parity": "packs/tn2109/qa/summary.json"
+    },
+    {
+      "id": "tn2209",
+      "title": "TN2209",
+      "subtitle": "Оформление 2209",
+      "format": "tn2209",
+      "manifest": "packs/tn2209/scenes.json",
+      "project": "packs/tn2209/ir/project.json"
+    }
+  ]
+}

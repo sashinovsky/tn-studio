@@ -1,0 +1,2558 @@
+{
+  "version": 1,
+  "project": "TN2109",
+  "scenes": [
+    {
+      "id": "comp_2",
+      "name": "TN_INTRO10SEC_LIGHT",
+      "title": "Light",
+      "role": "intro",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_914.fill.1.3",
+          "label": "chromakey",
+          "type": "color",
+          "default": [
+            0,
+            1,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_2",
+            "layer_id": "layr_914",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_911.fill.1.2.3.4",
+          "label": "module",
+          "type": "color",
+          "default": [
+            1,
+            0,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_92",
+            "layer_id": "layr_911",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_909",
+          "label": "Утренние",
+          "type": "text",
+          "default": "Утренние",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_92",
+            "layer_id": "layr_909",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "plate-grows",
+          "line_count": 1
+        },
+        {
+          "id": "layr_909.fill.1.3",
+          "label": "sub",
+          "type": "color",
+          "default": [
+            1,
+            1,
+            1
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_92",
+            "layer_id": "layr_909",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_908.fill.1.2.3.4",
+          "label": "SubTitle",
+          "type": "color",
+          "default": [
+            1,
+            0.30196078431373,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_92",
+            "layer_id": "layr_908",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_126",
+          "label": "НОВОСТИ",
+          "type": "text",
+          "default": "НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_122",
+            "layer_id": "layr_126",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_125",
+          "label": "теледрочерские",
+          "type": "text",
+          "default": "теледрочерские",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_122",
+            "layer_id": "layr_125",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_124.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0.60000002384186,
+            0.1803921610117,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_122",
+            "layer_id": "layr_124",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "ftg_211",
+          "label": "MAIN#2_BG_16X9.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_211",
+            "layers": [
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_16"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_199",
+          "label": "Flare - 52829.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_199",
+            "layers": [
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_224"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_150",
+          "label": "Earth - 42426.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_150",
+            "layers": [
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_171"
+              },
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_151"
+              },
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_168"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_163",
+          "label": "TN_INTRO_LIGHT.wav",
+          "type": "audio",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_163",
+            "layers": [
+              {
+                "comp_id": "comp_2",
+                "layer_id": "layr_166"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 499,
+      "poster": "posters/poster_comp_2.jpg",
+      "ir": "scene/comp_2.ir.json",
+      "markers": [
+        {
+          "t_s": 0,
+          "t_frames": 0,
+          "value": {
+            "comment": "если надо заменить футаж или логотип, нажимаем на нужный футаж (или логотип) зажимаем «alt» и перетаскиваем из проекта в футаж",
+            "duration": 20,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 1,
+            "protectedRegion": true
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_174",
+      "name": "TN_INTRO15SEC_DAY",
+      "title": "Day",
+      "role": "intro",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 750,
+      "params": [
+        {
+          "id": "layr_916.fill.1.3",
+          "label": "chromakey",
+          "type": "color",
+          "default": [
+            0,
+            1,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_174",
+            "layer_id": "layr_916",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_864.fill.1.2.3.4",
+          "label": "module",
+          "type": "color",
+          "default": [
+            1,
+            0,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_29",
+            "layer_id": "layr_864",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_62",
+          "label": "НОВОСТИ",
+          "type": "text",
+          "default": "НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_44",
+            "layer_id": "layr_62",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_61",
+          "label": "теледрочерские",
+          "type": "text",
+          "default": "теледрочерские",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_44",
+            "layer_id": "layr_61",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_57.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0.2549019753933,
+            0.30196079611778,
+            0.21568627655506
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_44",
+            "layer_id": "layr_57",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "ftg_201",
+          "label": "MAIN#1_BG_16X9.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_201",
+            "layers": [
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_183"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_199",
+          "label": "Flare - 52829.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_199",
+            "layers": [
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_200"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_212",
+          "label": "World - 26070.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_212",
+            "layers": [
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_213"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_150",
+          "label": "Earth - 42426.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_150",
+            "layers": [
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_181"
+              },
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_179"
+              },
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_177"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_162",
+          "label": "TN_INTRO_DAY.wav",
+          "type": "audio",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_162",
+            "layers": [
+              {
+                "comp_id": "comp_174",
+                "layer_id": "layr_198"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 749,
+      "poster": "posters/poster_comp_174.jpg",
+      "ir": "scene/comp_174.ir.json",
+      "markers": [
+        {
+          "t_s": 0,
+          "t_frames": 0,
+          "value": {
+            "comment": "если надо заменить футаж или логотип, нажимаем на нужный футаж (или логотип) зажимаем «alt» и перетаскиваем из проекта в футаж",
+            "duration": 20,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 1,
+            "protectedRegion": true
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_226",
+      "name": "TN_INTRO20SEC_NIGHT",
+      "title": "Night",
+      "role": "intro",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 1000,
+      "params": [
+        {
+          "id": "layr_917.fill.1.3",
+          "label": "chromakey",
+          "type": "color",
+          "default": [
+            0,
+            1,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_226",
+            "layer_id": "layr_917",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_837.fill.1.2.3.4",
+          "label": "module",
+          "type": "color",
+          "default": [
+            1,
+            0,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_79",
+            "layer_id": "layr_837",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_835",
+          "label": "Вечерние",
+          "type": "text",
+          "default": "Вечерние",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_79",
+            "layer_id": "layr_835",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "plate-grows",
+          "line_count": 1
+        },
+        {
+          "id": "layr_835.fill.1.3",
+          "label": "sub",
+          "type": "color",
+          "default": [
+            1,
+            1,
+            1
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_79",
+            "layer_id": "layr_835",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_834.fill.1.2.3.4",
+          "label": "SubTitle",
+          "type": "color",
+          "default": [
+            0.06666666666667,
+            0.06666666666667,
+            0.06666666666667
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_79",
+            "layer_id": "layr_834",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_110",
+          "label": "НОВОСТИ",
+          "type": "text",
+          "default": "НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_106",
+            "layer_id": "layr_110",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_109",
+          "label": "теледрочерские",
+          "type": "text",
+          "default": "теледрочерские",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_106",
+            "layer_id": "layr_109",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_108.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0.1843137294054,
+            0.1843137294054,
+            0.1843137294054
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_106",
+            "layer_id": "layr_108",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "ftg_255",
+          "label": "BG#1_COMMET_16X9.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_255",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_239"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_199",
+          "label": "Flare - 52829.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_199",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_237"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_265",
+          "label": "Earth - 68293.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_265",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_268"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_212",
+          "label": "World - 26070.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_212",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_235"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_150",
+          "label": "Earth - 42426.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_150",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_233"
+              },
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_231"
+              },
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_229"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_164",
+          "label": "TN_INTRO_NIGHT.wav",
+          "type": "audio",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_164",
+            "layers": [
+              {
+                "comp_id": "comp_226",
+                "layer_id": "layr_253"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 999,
+      "poster": "posters/poster_comp_226.jpg",
+      "ir": "scene/comp_226.ir.json",
+      "markers": [
+        {
+          "t_s": 0,
+          "t_frames": 0,
+          "value": {
+            "comment": "если надо заменить футаж или логотип, нажимаем на нужный футаж (или логотип) зажимаем «alt» и перетаскиваем из проекта в футаж",
+            "duration": 20,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 1,
+            "protectedRegion": true
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_478",
+      "name": "TN_INTRO20SEC_SATURDAY",
+      "title": "Saturday",
+      "role": "intro",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 1000,
+      "params": [
+        {
+          "id": "layr_918.fill.1.3",
+          "label": "chromakey",
+          "type": "color",
+          "default": [
+            0,
+            1,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_478",
+            "layer_id": "layr_918",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_766.fill.1.2.3.4",
+          "label": "module",
+          "type": "color",
+          "default": [
+            1,
+            0,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_430",
+            "layer_id": "layr_766",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_764",
+          "label": "Суббота",
+          "type": "text",
+          "default": "Суббота",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_430",
+            "layer_id": "layr_764",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "plate-grows",
+          "line_count": 1
+        },
+        {
+          "id": "layr_764.fill.1.3",
+          "label": "sub",
+          "type": "color",
+          "default": [
+            1,
+            1,
+            1
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_430",
+            "layer_id": "layr_764",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_763.fill.1.2.3.4",
+          "label": "SubTitle",
+          "type": "color",
+          "default": [
+            0.34509803921569,
+            0.12549019607843,
+            0.41960784313725
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_430",
+            "layer_id": "layr_763",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_374",
+          "label": "НОВОСТИ",
+          "type": "text",
+          "default": "НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_370",
+            "layer_id": "layr_374",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_373",
+          "label": "теледрочерские",
+          "type": "text",
+          "default": "теледрочерские",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_370",
+            "layer_id": "layr_373",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_372.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0.44705882668495,
+            0.16470588743687,
+            0.54509806632996
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_370",
+            "layer_id": "layr_372",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "ftg_534",
+          "label": "SUB_BG_16X9.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_534",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_493"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_199",
+          "label": "Flare - 52829.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_199",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_491"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_265",
+          "label": "Earth - 68293.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_265",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_489"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_212",
+          "label": "World - 26070.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_212",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_487"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_150",
+          "label": "Earth - 42426.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_150",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_485"
+              },
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_483"
+              },
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_481"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_164",
+          "label": "TN_INTRO_NIGHT.wav",
+          "type": "audio",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_164",
+            "layers": [
+              {
+                "comp_id": "comp_478",
+                "layer_id": "layr_480"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 999,
+      "poster": "posters/poster_comp_478.jpg",
+      "ir": "scene/comp_478.ir.json",
+      "markers": [
+        {
+          "t_s": 0,
+          "t_frames": 0,
+          "value": {
+            "comment": "если надо заменить футаж или логотип, нажимаем на нужный футаж (или логотип) зажимаем «alt» и перетаскиваем из проекта в футаж",
+            "duration": 20,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 1,
+            "protectedRegion": true
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_506",
+      "name": "TN_INTRO20SEC_SUNDAY",
+      "title": "Sunday",
+      "role": "intro",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 1000,
+      "params": [
+        {
+          "id": "layr_919.fill.1.3",
+          "label": "chromakey",
+          "type": "color",
+          "default": [
+            0,
+            1,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_506",
+            "layer_id": "layr_919",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_810",
+          "label": "Воскресенье",
+          "type": "text",
+          "default": "Воскресенье",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_445",
+            "layer_id": "layr_810",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "plate-grows",
+          "line_count": 1
+        },
+        {
+          "id": "layr_810.fill.1.3",
+          "label": "sub",
+          "type": "color",
+          "default": [
+            1,
+            1,
+            1
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_445",
+            "layer_id": "layr_810",
+            "group": "ADBE Effect Parade",
+            "property": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "id": "layr_809.fill.1.2.3.4",
+          "label": "SubTitle",
+          "type": "color",
+          "default": [
+            0,
+            0.26666666666667,
+            0.52156862745098
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_445",
+            "layer_id": "layr_809",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "layr_389",
+          "label": "НОВОСТИ",
+          "type": "text",
+          "default": "НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_385",
+            "layer_id": "layr_389",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_388",
+          "label": "теледрочерские",
+          "type": "text",
+          "default": "теледрочерские",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_385",
+            "layer_id": "layr_388",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_387.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0,
+            0.32156863808632,
+            0.62745100259781
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_385",
+            "layer_id": "layr_387",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "ftg_535",
+          "label": "VOS_BG_16X9.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_535",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_521"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_199",
+          "label": "Flare - 52829.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_199",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_519"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_265",
+          "label": "Earth - 68293.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_265",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_517"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_212",
+          "label": "World - 26070.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_212",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_515"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_150",
+          "label": "Earth - 42426.mp4",
+          "type": "video",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_150",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_513"
+              },
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_511"
+              },
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_509"
+              }
+            ]
+          },
+          "missing": false
+        },
+        {
+          "id": "ftg_164",
+          "label": "TN_INTRO_NIGHT.wav",
+          "type": "audio",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_164",
+            "layers": [
+              {
+                "comp_id": "comp_506",
+                "layer_id": "layr_508"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 999,
+      "poster": "posters/poster_comp_506.jpg",
+      "ir": "scene/comp_506.ir.json",
+      "markers": [
+        {
+          "t_s": 0,
+          "t_frames": 0,
+          "value": {
+            "comment": "если надо заменить футаж или логотип, нажимаем на нужный футаж (или логотип) зажимаем «alt» и перетаскиваем из проекта в футаж",
+            "duration": 20,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 1,
+            "protectedRegion": true
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_1123",
+      "name": "Композиция 1",
+      "title": "Композиция 1",
+      "role": "other",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 1500,
+      "params": [
+        {
+          "id": "ftg_1205",
+          "label": "Slide 16_9 - 3.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_1205",
+            "layers": [
+              {
+                "comp_id": "comp_1123",
+                "layer_id": "layr_1216"
+              }
+            ]
+          },
+          "missing": true
+        },
+        {
+          "id": "ftg_1118",
+          "label": "Slide 16_9 - 4.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_1118",
+            "layers": [
+              {
+                "comp_id": "comp_1123",
+                "layer_id": "layr_1137"
+              }
+            ]
+          },
+          "missing": true
+        }
+      ],
+      "poster_frame": 1499,
+      "poster": null,
+      "ir": "scene/comp_1123.ir.json",
+      "markers": [],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_953",
+      "name": "TN_MARKER_DAY",
+      "title": "Day",
+      "role": "marker",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_949",
+          "label": "теледрочерские НОВОСТИ",
+          "type": "text",
+          "default": "теледрочерские НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_932",
+            "layer_id": "layr_949",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_947.fill.1.2.3.4",
+          "label": "TITLE",
+          "type": "color",
+          "default": [
+            0.25490196078431,
+            0.30196078431373,
+            0.2156862745098
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_932",
+            "layer_id": "layr_947",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "ftg_968",
+          "label": "GRID_R24_CUSTOM.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_968",
+            "layers": [
+              {
+                "comp_id": "comp_953",
+                "layer_id": "layr_969"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 250,
+      "poster": "posters/poster_comp_953.jpg",
+      "ir": "scene/comp_953.ir.json",
+      "markers": [
+        {
+          "t_s": 1,
+          "t_frames": 50,
+          "value": {
+            "comment": "IN\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        },
+        {
+          "t_s": 9,
+          "t_frames": 450,
+          "value": {
+            "comment": "OUT\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 1056,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14213,
+          "positionType": 14412,
+          "position": 84,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 984,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "comp_972",
+      "name": "TN_MARKER_LIGHT",
+      "title": "Light",
+      "role": "marker",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_1032",
+          "label": "теледрочерские НОВОСТИ",
+          "type": "text",
+          "default": "теледрочерские НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1028",
+            "layer_id": "layr_1032",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1030.fill.1.2.3.4",
+          "label": "TITLE",
+          "type": "color",
+          "default": [
+            0.6,
+            0.18039215686275,
+            0
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_1028",
+            "layer_id": "layr_1030",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "ftg_968",
+          "label": "GRID_R24_CUSTOM.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_968",
+            "layers": [
+              {
+                "comp_id": "comp_972",
+                "layer_id": "layr_975"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 250,
+      "poster": "posters/poster_comp_972.jpg",
+      "ir": "scene/comp_972.ir.json",
+      "markers": [
+        {
+          "t_s": 1,
+          "t_frames": 50,
+          "value": {
+            "comment": "IN",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        },
+        {
+          "t_s": 9,
+          "t_frames": 450,
+          "value": {
+            "comment": "OUT\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 1056,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14213,
+          "positionType": 14412,
+          "position": 84,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 984,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "comp_986",
+      "name": "TN_MARKER_NIGHT",
+      "title": "Night",
+      "role": "marker",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_1048",
+          "label": "теледрочерские НОВОСТИ",
+          "type": "text",
+          "default": "теледрочерские НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1044",
+            "layer_id": "layr_1048",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1046.fill.1.2.3.4",
+          "label": "TITLE",
+          "type": "color",
+          "default": [
+            0.1843137254902,
+            0.1843137254902,
+            0.1843137254902
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_1044",
+            "layer_id": "layr_1046",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "ftg_968",
+          "label": "GRID_R24_CUSTOM.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_968",
+            "layers": [
+              {
+                "comp_id": "comp_986",
+                "layer_id": "layr_989"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 250,
+      "poster": "posters/poster_comp_986.jpg",
+      "ir": "scene/comp_986.ir.json",
+      "markers": [
+        {
+          "t_s": 1,
+          "t_frames": 50,
+          "value": {
+            "comment": "IN\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        },
+        {
+          "t_s": 9,
+          "t_frames": 450,
+          "value": {
+            "comment": "OUT\r\n\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 1056,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14213,
+          "positionType": 14412,
+          "position": 84,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 984,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "comp_1000",
+      "name": "TN_MARKER_SATURDAY",
+      "title": "Saturday",
+      "role": "marker",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_1064",
+          "label": "теледрочерские НОВОСТИ",
+          "type": "text",
+          "default": "теледрочерские НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1060",
+            "layer_id": "layr_1064",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1062.fill.1.2.3.4",
+          "label": "TITLE",
+          "type": "color",
+          "default": [
+            0.44705882352941,
+            0.16470588235294,
+            0.54509803921569
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_1060",
+            "layer_id": "layr_1062",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "ftg_968",
+          "label": "GRID_R24_CUSTOM.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_968",
+            "layers": [
+              {
+                "comp_id": "comp_1000",
+                "layer_id": "layr_1003"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 250,
+      "poster": "posters/poster_comp_1000.jpg",
+      "ir": "scene/comp_1000.ir.json",
+      "markers": [
+        {
+          "t_s": 1,
+          "t_frames": 50,
+          "value": {
+            "comment": "IN\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        },
+        {
+          "t_s": 9,
+          "t_frames": 450,
+          "value": {
+            "comment": "OUT",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 1056,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14213,
+          "positionType": 14412,
+          "position": 84,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 984,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "comp_1014",
+      "name": "TN_MARKER_SUNDAY",
+      "title": "Sunday",
+      "role": "marker",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_1080",
+          "label": "теледрочерские НОВОСТИ",
+          "type": "text",
+          "default": "теледрочерские НОВОСТИ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1076",
+            "layer_id": "layr_1080",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1078.fill.1.2.3.4",
+          "label": "TITLE",
+          "type": "color",
+          "default": [
+            0,
+            0.32156862745098,
+            0.62745098039216
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_1076",
+            "layer_id": "layr_1078",
+            "group": "ADBE Root Vectors Group",
+            "property": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "ftg_968",
+          "label": "GRID_R24_CUSTOM.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_968",
+            "layers": [
+              {
+                "comp_id": "comp_1014",
+                "layer_id": "layr_1017"
+              }
+            ]
+          },
+          "missing": false
+        }
+      ],
+      "poster_frame": 250,
+      "poster": "posters/poster_comp_1014.jpg",
+      "ir": "scene/comp_1014.ir.json",
+      "markers": [
+        {
+          "t_s": 1,
+          "t_frames": 50,
+          "value": {
+            "comment": "IN\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        },
+        {
+          "t_s": 9,
+          "t_frames": 450,
+          "value": {
+            "comment": "OUT\r\n",
+            "duration": 0,
+            "chapter": "",
+            "url": "",
+            "frameTarget": "",
+            "cuePointName": "",
+            "eventCuePoint": true,
+            "label": 0,
+            "protectedRegion": false
+          },
+          "in_mode": "hold",
+          "out_mode": "hold",
+          "ease_in": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "ease_out": [
+            {
+              "speed": 0,
+              "influence": 0
+            }
+          ],
+          "spatial_in": null,
+          "spatial_out": null,
+          "roving": false,
+          "spatial_auto": false,
+          "temporal_auto": false,
+          "temporal_continuous": false
+        }
+      ],
+      "guides": [
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 1056,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14213,
+          "positionType": 14412,
+          "position": 84,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        },
+        {
+          "orientationType": 14212,
+          "positionType": 14412,
+          "position": 984,
+          "color": [
+            0.125,
+            0.87800002098083,
+            1
+          ],
+          "pinned": false
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "comp_1248",
+      "name": "FULL_LOGOTYPE_TN_MAIN 2",
+      "title": "FULL_LOGOTYPE_TN_MAIN 2",
+      "role": "other",
+      "width": 690,
+      "height": 230,
+      "fps": 50,
+      "frames": 500,
+      "params": [
+        {
+          "id": "layr_1253",
+          "label": "ДУРАКОВ",
+          "type": "text",
+          "default": "ДУРАКОВ",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1248",
+            "layer_id": "layr_1253",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1251",
+          "label": "ХРОНИКА       №51",
+          "type": "text",
+          "default": " ХРОНИКА       №51",
+          "provenance": "text",
+          "target": {
+            "comp_id": "comp_1248",
+            "layer_id": "layr_1251",
+            "group": "ADBE Text Properties",
+            "property": [
+              1
+            ]
+          },
+          "fit": "clip",
+          "line_count": 1
+        },
+        {
+          "id": "layr_1250.fill.3.3",
+          "label": "FULL_LOGOTYPE_TN_PREVIEW",
+          "type": "color",
+          "default": [
+            0.2549019753933,
+            0.30196079611778,
+            0.21568627655506
+          ],
+          "provenance": "color",
+          "target": {
+            "comp_id": "comp_1248",
+            "layer_id": "layr_1250",
+            "group": "ADBE Effect Parade",
+            "property": [
+              3,
+              3
+            ]
+          }
+        }
+      ],
+      "poster_frame": 499,
+      "poster": null,
+      "ir": "scene/comp_1248.ir.json",
+      "markers": [],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_1191",
+      "name": "Slide 16_9 - 1",
+      "title": "Slide 16_9 - 1",
+      "role": "other",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 750,
+      "params": [
+        {
+          "id": "ftg_1189",
+          "label": "Slide 16_9 - 1.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_1189",
+            "layers": [
+              {
+                "comp_id": "comp_1191",
+                "layer_id": "layr_1203"
+              }
+            ]
+          },
+          "missing": true
+        }
+      ],
+      "poster_frame": 749,
+      "poster": null,
+      "ir": "scene/comp_1191.ir.json",
+      "markers": [],
+      "guides": [],
+      "verified": false
+    },
+    {
+      "id": "comp_1217",
+      "name": "Slide 16_9 - 3",
+      "title": "Slide 16_9 - 3",
+      "role": "other",
+      "width": 1920,
+      "height": 1080,
+      "fps": 50,
+      "frames": 750,
+      "params": [
+        {
+          "id": "ftg_1205",
+          "label": "Slide 16_9 - 3.png",
+          "type": "image",
+          "default": null,
+          "provenance": "slot",
+          "target": {
+            "asset_id": "ftg_1205",
+            "layers": [
+              {
+                "comp_id": "comp_1217",
+                "layer_id": "layr_1229"
+              }
+            ]
+          },
+          "missing": true
+        }
+      ],
+      "poster_frame": 749,
+      "poster": null,
+      "ir": "scene/comp_1217.ir.json",
+      "markers": [],
+      "guides": [],
+      "verified": false
+    }
+  ]
+}
