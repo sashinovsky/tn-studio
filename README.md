@@ -25,6 +25,4 @@
 ## Выражаю благодарность дизайнерам которые сделали данное оформление, и участвовали в его создании
 - **YAR (t.me/by_yyarr), AeroCore**
 
-[![License: GNU GPL v3](https://shields.io)](https://gnu.org)
-
 Этот проект распространяется под лицензией [GNU General Public License v3.0](https://gnu.org).
